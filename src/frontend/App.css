@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Integral CF', Arial, sans-serif;
+}
+
+body {
+  font-family: 'Integral CF', Arial, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+.app {
+  min-height: 100vh;
+  max-width: 1440px; /* Максимальная ширина сайта */
+  margin: 0 auto; /* Центрирование */
+  background: #fff;
+}
+
+.catalog-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.filters-sidebar {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.products-main {
+  flex: 1;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+@media (max-width: 768px) {
+  .catalog-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .filters-sidebar {
+    position: static;
+  }
+
+  .cart-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

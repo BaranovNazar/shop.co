@@ -1,0 +1,164 @@
+.registration-page {
+  min-height: 100vh;
+  background: #fff; /* Белый фон страницы */
+}
+
+.registration-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  min-height: calc(100vh - 160px);
+}
+
+.registration-form {
+  display: flex;
+  max-width: 900px;
+  width: 100%;
+  background: #000; /* Чёрный фон формы */
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  min-height: 600px;
+  color: #fff; /* Белый текст */
+}
+
+.form-left {
+  flex: 1;
+  position: relative;
+}
+
+.form-background {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  position: relative;
+}
+
+.form-background::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5); /* Затемнение картинки */
+}
+
+.form-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  position: relative;
+  z-index: 1;
+}
+
+.form-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px;
+  background: #000; /* Чёрный фон правой части */
+}
+
+.form-content {
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+}
+
+.user-icon {
+  margin-bottom: 40px;
+  color: #fff; /* Белая иконка */
+}
+
+.user-icon svg {
+  display: block;
+  margin: 0 auto;
+}
+
+.auth-form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 2px solid #333; /* Тёмная граница */
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: #1a1a1a; /* Тёмный фон инпутов */
+  color: #fff; /* Белый текст */
+}
+
+.form-input:focus {
+  border-color: #fff; /* Белая граница при фокусе */
+  outline: none;
+  background: #2a2a2a; /* Немного светлее при фокусе */
+}
+
+.form-input::placeholder {
+  color: #888; /* Серый плейсхолдер */
+}
+
+.register-btn {
+  width: 100%;
+  padding: 15px;
+  background: #fff; /* Белая кнопка */
+  color: #000; /* Чёрный текст */
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.register-btn:hover {
+  background: #e0e0e0; /* Светло-серый при hover */
+  transform: translateY(-2px);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .registration-form {
+    flex-direction: column;
+    max-width: 400px;
+  }
+  
+  .form-left {
+    min-height: 200px;
+  }
+  
+  .form-title {
+    font-size: 32px;
+  }
+  
+  .form-right {
+    padding: 40px 20px;
+  }
+  
+  .registration-container {
+    padding: 40px 15px;
+  }
+}
+
+/* Если картинки нет, используем градиент на чёрном фоне */
+.form-background:empty {
+  background: linear-gradient(135deg, #333 0%, #666 100%);
+}

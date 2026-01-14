@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE "Cart" ADD COLUMN     "total_price" DOUBLE PRECISION NOT NULL DEFAULT 0;
